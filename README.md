@@ -37,8 +37,4 @@ Note
 
 This is a front-end academic project. Appointment data is stored in browser LocalStorage. No backend or database is connected.
 
-Developer
-
-BCA Student
-
 Project: CarePlus Hospital Appointment Booking System
