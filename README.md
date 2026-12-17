@@ -1,7 +1,7 @@
-**CarePlus Hospital Appointment Booking System
-**
-**A responsive hospital appointment booking web application developed using HTML, CSS, and JavaScript.
-**
+CarePlus Hospital Appointment Booking System
+
+A responsive hospital appointment booking web application developed using HTML, CSS, and JavaScript.
+
 Features
 
 - Dashboard with appointment statistics.
